@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| **Status** | Draft — awaiting review |
+| **Status** | Approved — 2026-12-07 |
 | **Owner** | Prateek |
 | **Jira** | [DEV space](https://prateekg-dev.atlassian.net/jira/software/projects/DEV) |
 | **Last updated** | 2026-12-07 |
@@ -147,18 +147,18 @@ Each significant choice gets an **Architecture Decision Record** in `docs/adr/`.
 | **M7 — Import/Export** | Import code from file, export JSON/Markdown | Users can bring data in and take it out |
 | **Later** | Custom types, billing, Redis, more export formats | — |
 
-## 9. Proposed Jira epics
+## 9. Jira epics
 
 | Epic | Milestone |
 |---|---|
-| DEV · Platform foundations | M0 |
-| DEV · Authentication | M1 |
-| DEV · Items & item types | M2 |
-| DEV · Collections | M3 |
-| DEV · Search & discovery | M4 |
-| DEV · AI features | M5 |
-| DEV · File storage & Pro plan | M6 |
-| DEV · Import & export | M7 |
+| [DEV-1](https://prateekg-dev.atlassian.net/browse/DEV-1) · Platform foundations | M0 |
+| [DEV-2](https://prateekg-dev.atlassian.net/browse/DEV-2) · Authentication | M1 |
+| [DEV-3](https://prateekg-dev.atlassian.net/browse/DEV-3) · Items & item types | M2 |
+| [DEV-4](https://prateekg-dev.atlassian.net/browse/DEV-4) · Collections | M3 |
+| [DEV-5](https://prateekg-dev.atlassian.net/browse/DEV-5) · Search & discovery | M4 |
+| [DEV-6](https://prateekg-dev.atlassian.net/browse/DEV-6) · AI features | M5 |
+| [DEV-7](https://prateekg-dev.atlassian.net/browse/DEV-7) · File storage & Pro plan | M6 |
+| [DEV-8](https://prateekg-dev.atlassian.net/browse/DEV-8) · Import & export | M7 |
 
 Stories under each epic will carry acceptance criteria written as *Given / When / Then*.
 
